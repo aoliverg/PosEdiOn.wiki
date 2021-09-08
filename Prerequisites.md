@@ -21,15 +21,23 @@ pip install nltk XlsxWriter numpy chronometer jieba pynput pyperclip PyYAML
 ```
 
 (in Linux or Mac)
+```
 sudo pip3 install nltk XlsxWriter numpy chronometer jieba pynput pyperclip PyYAML
+```
 
 (note: if you have only installed a version 3 of Python the command pip3 may be pip instead)
 
 In some systems the command pip3 (or pip) may not be installed. If this is your case, use the package manager of your system to install it. In Ubuntu and some other Debian-based distributions you can install pip3 with the following command:
 
+```
 sudo apt-get install python3-pip
+```
 
+Once you have installed the interpreter and the prerequisites, you can run the Python versions of the programs:
 
+* To run the programs with GUI interface, you can run them by double-clicking in the file browser. The programs with GUI interface are: txt2PosEdiOn-GUI.py, XLIFF2PosEdiOn-GUI.py, PosEdiOn.py, PosEdiOn-analyzer.py.
+
+* To run the programs without GUI interface, you can run them in the Terminal (or CMD in Windows). The programs without GUI interface are: txt2PosEdiOn.py, XLIFF2PosEdiOn.py.
 
 
 
