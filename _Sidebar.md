@@ -1,5 +1,7 @@
-* [Home][home]
-* [Technical documentation][documentation]
+* [PosEdion Documentation][home]
+** [Prerequisites][prerequisites]
+** [User manual][usermanual]
 
 [home]: https://github.com/aoliverg/PosEdiOn/wiki
-[documentation]: https://github.com/aoliverg/PosEdiOn/wiki/User-Manual
+[prerequisites]: https://github.com/aoliverg/PosEdiOn/wiki/Prerequisites
+[usermanual]: https://github.com/aoliverg/PosEdiOn/wiki/User-Manual
