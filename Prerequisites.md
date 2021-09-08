@@ -37,7 +37,36 @@ Once you have installed the interpreter and the prerequisites, you can run the P
 
 * To run the programs with GUI interface, you can run them by double-clicking in the file browser. The programs with GUI interface are: txt2PosEdiOn-GUI.py, XLIFF2PosEdiOn-GUI.py, PosEdiOn.py, PosEdiOn-analyzer.py.
 
-* To run the programs without GUI interface, you can run them in the Terminal (or CMD in Windows). The programs without GUI interface are: txt2PosEdiOn.py, XLIFF2PosEdiOn.py.
+* To run the programs without GUI interface, you can run them in the Terminal (or CMD in Windows). The programs without GUI interface are: txt2PosEdiOn.py, XLIFF2PosEdiOn.py. For example:
 
+```
+python3 txt2PosEdiOn.py
+```
+
+(depending on the installed versions of Python you may need to start the command with python instead of python3)
+
+These programs without GUI interface can be accessed with the -h parameter to get the help. For example:
+
+```
+python3 txt2PosEdiOn.py
+```
+
+and you'll get:
+
+```
+usage: txt2PosEdiOn.py [-h] --source SOURCEFILENAME [--rawMT RAWMTFILENAME] --project PROJECT_NAME
+
+createPosEdiOnProject: a command-line program to create projects for PosEdiOn
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --source SOURCEFILENAME
+                        The source language text file name.
+  --rawMT RAWMTFILENAME
+                        The raw machine translated text file.
+  --project PROJECT_NAME
+                        The name of the project (sqlite3 file)
+
+```
 
 
