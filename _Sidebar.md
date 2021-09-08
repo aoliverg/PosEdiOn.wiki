@@ -1,1 +1,2 @@
-Documentation
+* [Home][home]
+* [Technical documentation][documentation]
