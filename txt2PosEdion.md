@@ -37,3 +37,11 @@ python3 txt2PosEdiOn-GUI.py
 Once started, a simple GUI interface appears:
 
 ![](https://github.com/aoliverg/imageswiki/blob/main/txt2PosEdiOn-GUI.png)
+
+To use this version we can use the following buttons in the interface:
+
+* Select source file: to select the path and name of the source file.
+* Select rawMT file: to select the path and name of the machine translated file.
+* Select PosEdiOn file: to select the path and name of the project file. 
+* Clear: to clear all the selections.
+* GO!: to create the project
