@@ -1,6 +1,7 @@
 * [PosEdion Documentation][home]
    - [Prerequisites][prerequisites]
    - [User manual][usermanual]
+      - [PosEdiOn projects format][projectformat]
       - [txt2PosEdiOn][txt2PosEdiOn]
       - [XLIFF2PosEdiOn][XLIFF2PosEdiOn]
       - [PosEdiOn][PosEdiOn]
@@ -15,3 +16,4 @@
 [PosEdiOn]: https://github.com/aoliverg/PosEdiOn/wiki/PosEdion
 [PosEdionanalyzer]: https://github.com/aoliverg/PosEdiOn/wiki/PosEdiOn-analyzer
 [tutorial]: https://github.com/aoliverg/PosEdiOn/wiki/Tutorial
+[projectformat]: https://github.com/aoliverg/PosEdiOn/wiki/PosEdiOn-projects-format
