@@ -36,3 +36,4 @@ python3 txt2PosEdiOn-GUI.py
 
 Once started, a simple GUI interface appears:
 
+![](https://github.com/aoliverg/imageswiki/blob/main/txt2PosEdiOn-GUI.png)
