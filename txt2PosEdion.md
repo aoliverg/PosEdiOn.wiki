@@ -4,7 +4,7 @@ The txt2PosEdion program allows for the creation of PosEdiOn projects from text 
 
 This program should be used in the terminal. Using the -h option the help of the program is shown:
 
-'''
+```
 python3 txt2PosEdiOn.py -h
 usage: txt2PosEdiOn.py [-h] --source SOURCEFILENAME [--rawMT RAWMTFILENAME] --project PROJECT_NAME
 
@@ -18,12 +18,12 @@ optional arguments:
                         The raw machine translated text file.
   --project PROJECT_NAME
                         The name of the project (sqlite3 file)
-'''
+```
 
 Then, if the source file is source.txt and the rawMT file is rawMT.txt and we want to call the project file project.sqlite we should write:
 
-'''
+```
 python3 txt2PosEdiOn.py --source source.txt --rawMT rawMT.txt --project project.sqlite
-'''
+```
 
 **Version with GUI**
