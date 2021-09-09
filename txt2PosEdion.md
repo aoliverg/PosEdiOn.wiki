@@ -27,3 +27,12 @@ python3 txt2PosEdiOn.py --source source.txt --rawMT rawMT.txt --project project.
 ```
 
 **Version with GUI**
+
+To start the version with GUI interface we can double clic over the program in the file browser o to write in the terminal:
+
+```
+python3 txt2PosEdiOn-GUI.py
+```
+
+Once started, a simple GUI interface appears:
+
