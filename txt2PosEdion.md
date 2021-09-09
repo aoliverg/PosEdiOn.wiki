@@ -1,1 +1,29 @@
-txt2PosEdion manual
+The txt2PosEdion program allows for the creation of PosEdiOn projects from text files (source and rawMT files). These files should ideally be segmented with one segment per line. The program is distributed in two versions: without GUI interface (txt2Posedion) and with GUI interface (txt2PosEdiOn-GUI).
+
+**Version with no GUI**
+
+This program should be used in the terminal. Using the -h option the help of the program is shown:
+
+'''
+python3 txt2PosEdiOn.py -h
+usage: txt2PosEdiOn.py [-h] --source SOURCEFILENAME [--rawMT RAWMTFILENAME] --project PROJECT_NAME
+
+createPosEdiOnProject: a command-line program to create projects for PosEdiOn
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --source SOURCEFILENAME
+                        The source language text file name.
+  --rawMT RAWMTFILENAME
+                        The raw machine translated text file.
+  --project PROJECT_NAME
+                        The name of the project (sqlite3 file)
+'''
+
+Then, if the source file is source.txt and the rawMT file is rawMT.txt and we want to call the project file project.sqlite we should write:
+
+'''
+python3 txt2PosEdiOn.py --source source.txt --rawMT rawMT.txt --project project.sqlite
+'''
+
+**Version with GUI**
