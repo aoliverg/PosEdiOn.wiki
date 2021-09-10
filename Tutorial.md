@@ -69,3 +69,4 @@ The editor can work in Insert or Overwrite mode. The behaviour can be changed us
 
 You can use copy (**Ctrl+c**), cut (**Ctrl+x**) and paste (**Ctrl+v**) operations.
 
+The post-edition task can be stoped at any time closing the PosEdiOn program and restarted reopening the program again.
