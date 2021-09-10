@@ -75,9 +75,20 @@ The post-edition task can be stoped at any time closing the PosEdiOn program and
 
 In this part of the tutorial we will learn to use PosEdiOn-analyzer to analyze a post-edition process performed with PosEdion. You can use the projecte you have post-edited in the previous section of the tutorial. If you don't have any post-edited project you can use this [one](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-spa-postedited.zip). Download PosEdion-analyzer from [Github](https://github.com/aoliverg/PosEdiOn). Double click in the PosEdion-analyzer program and the following interface will appear:
 
+![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-1.PNG)
 
+To get the analysis we have to:
 
+* Select the project file (the .sqlite database inside the project's folder) using the **Open project file** button.
+* Select the path and name of the file that will contain the results with the **Results file** button. You don't need to indicate the extension of the file. Two files will be generated (an MS Excel xlsx file and a tabulated text file) containing the results.
+* Select the tokenizer for the target language in the **Tokenizer** list.
+* Press the **Analyze** button.
 
+Once the analysis is finished you can go to the **Results** tab to see the results:
+
+![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-3.PNG)
+
+The results can be copied to the clipboard using the **Copy to clipboard** button. Here we can observe an example of the full results.
 
 ```
 TOTAL EVALUATED SEGMENT PAIRS:10
@@ -118,3 +129,11 @@ TER:     0.9
 WER:     0.15
 %EdDist: 8.83
 ```
+
+The program also generates an MS Excel (.xlsx) file with two tabs. In the **All** tab we can observe the global results for all segments:
+
+![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-excel-1.PNG)
+
+In the **Detailed** tab we can observe the results for each segment:
+
+![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-excel-2.PNG)
