@@ -26,6 +26,13 @@ Then, if the source file is source.txt and the rawMT file is rawMT.txt and we wa
 python3 txt2PosEdiOn.py --source source.txt --rawMT rawMT.txt --project project.sqlite
 ```
 
+If you want to create a translation project (a project with no raw MT text) state only the source in the command:
+
+```
+python3 txt2PosEdiOn.py --source source.txt --rawMT rawMT.txt --project project.sqlite
+```
+
+
 **Version with GUI**
 
 To start the version with GUI interface we can double clic over the program in the file browser o to write in the terminal:
@@ -45,3 +52,5 @@ To use this version we can use the following buttons in the interface:
 * Select PosEdiOn file: to select the path and name of the project file. 
 * Clear: to clear all the selections.
 * GO!: to create the project
+
+If you want to create a translation project (a project with no raw MT text) keep the raw MT selection clear. If there is already a selection, use the **Clear** button to erase all of them.
