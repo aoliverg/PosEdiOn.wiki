@@ -46,19 +46,26 @@ You can choose one of these projects, download and uncompress it. A folder with 
 
 The lower toolbar includes the following elements (from left to right):
 
-* Chronometer. Indicates the time spent post-editing the whole document. It can be removed using the configuration file.
-* States the segment number you are in out of the total number of segments in the document.
-* Restart/Pause: This button is used to pause the post-editing chronometer. Users need to press this button if they want to stop post-editing and need to press it when they are ready to restart the task.
-* You can click in Accept to accept the current segment and move to the next one. You can also move throughout the segments using the Arrows buttons.
-* Go to. You can introduce the number of the segment you want to  move to.
+* **Chronometer**: Indicates the time spent post-editing the whole document. It can be removed using the configuration file.
+* **1/10**: States the segment number you are in out of the total number of segments in the document.
+* **Restart/Pause**: This button is used to pause the post-editing chronometer. Users need to press this button if they want to stop post-editing and need to press it when they are ready to restart the task.
+* You can click in **ACCEPT** to accept the current segment and move to the next one. You can also move throughout the segments using the Arrows buttons (**<<** and **>>**).
+* **Go to**: You can introduce the number of the segment you want to  move to.
 
 Each unit is translated/edited one at a time and navigation through the different segments of the document can be achieved in several ways:
 
-* Once the translator has finished post-editing a segment, he needs to validate it using the ACCEPT button or the Ctrl+Enter keys. When this is done, the tool marks the segment as validated and moves automatically to the next segment. A segment can be marked as validated (green background) using Ctrl+g
-* To move to the next segment without validating it the user can use the >> button or Ctrl+N.
-* To move to the previous segment without validating it the user can use the << button or Ctrl+P.
-* Using the GO TO box, where you can write the number of the segment you want to move to.
+* Once the translator has finished post-editing a segment, he needs to validate it using the **ACCEPT** button or the **Ctrl+Enter** keys. When this is done, the tool marks the segment as validated and moves automatically to the next segment. 
+* To move to the next segment without validating it the user can use the **>>** button or **Ctrl+N**.
+* To move to the previous segment without validating it the user can use the **<<** button or **Ctrl+P**.
+* Using the **GO TO** box, where you can write the number of the segment you want to move to.
 
-Once a segment is accepted, its background turns green. The user can mark a segment as validated (green) using Ctrl+g; or he can change the state to undone (white background) using Ctrl+w. Segments can also be marked as red (Ctrl+r) to indicate a problematic status. Red segments can be reached directly using Ctrl+s.
+Once a segment is accepted, its background turns green. The user can mark a segment as validated (green) using **Ctrl+g**; or he can change the state to undone (white background) using **Ctrl+w**. Segments can also be marked as red (**Ctrl+r**) to indicate a problematic status. Red segments can be reached directly using **Ctrl+s**.
 
+It is very important to use the **PAUSE** button each time we pause the postedition to avoid counting this time. When the button PAUSE is clicked, it changes to **RESTART**. When restarting the post-edition task, don't forget to click the RESTART button.
+
+PosEdiOn registers all the keys and mouse click when the application is in focus. When it looses the focus, any activity is registered.
+
+The editor can work in Insert or Overwrite mode. The behaviour can be changed using the corrsponding key in the keyboard. When the editor is in Insert mode the cursor links in black colour and the characters are inserted in the editor; when it is in Overwrite mode, the cursor links in red colour and the new characters delete the existing characters in the editor.
+
+You can use copy (**Ctrl+c**), cut (**Ctrl+x**) and paste (**Ctrl+v**) operations.
 
