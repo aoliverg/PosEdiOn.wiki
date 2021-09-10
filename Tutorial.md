@@ -29,3 +29,17 @@ We provide the following set of files to perform the evaluation:
 If you want to evaluate your own system you need a set of segments in the source languages with their corresponding reference translations to the target language. These segments should not be present in the training corpus of the MT system. Then, you need to translate the source segments with the MT system to be evaluated.
 
 Download MTUOC-Eval from [Github](https://github.com/aoliverg/MTUOC-eval) and read the prerequisites and how to run it in the [wiki](https://github.com/aoliverg/MTUOC-eval/wiki/MTUOC-eval) 
+
+# Post-editing a PosEdiOn project
+
+In this part of the tutorial we will learn to use PosEdiOn to post-edit a project. The project are already created and at the end of the tutorial we will learn to create PosEdiOn projects.
+
+PosEdiOn projects contain all the required files and also the PosEdiOn program (both as Python file and as Windows executable). You can choose one of the following projects to do the tutorial:
+
+* English-Spanish Neural MT: [project-NMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-spa.zip)
+* English-Spanish Statistical MT: [project-SMT-eng-spa.zip] (https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-SMT-eng-spa.zip)
+* English-French Neural MT: [project-NMT-eng-fra.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-fra.zip)
+
+You can choose one of these projects, download and uncompress it. A folder with the required files will be created. Then, access the folder and run PosEdiOn by double-clicking it (to the .py or .exe file). The following inferface will appear:
+
+
