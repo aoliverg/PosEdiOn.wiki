@@ -1,6 +1,6 @@
 # Introduction
 
-PosEdiOn is a simple editor for post-edition tasks where the source segment and the raw machine translated text are shown. The user can edit the raw machine translated text and all keyboard and mouse actions are stored in a database (the project file). 
+PosEdiOn is a simple editor for post-edition tasks where the source segment and the raw machine translated text are shown. The user can edit the raw machine translated text and all keyboard and mouse actions are stored in a database (the project file). Tranlation projects, where the raw MT text is empty are also allowed.
 
 # Instructions for posteditors
 
