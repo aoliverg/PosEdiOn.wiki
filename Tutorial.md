@@ -139,3 +139,49 @@ In the **Detailed** tab we can observe the results for each segment:
 ![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-excel-2.PNG)
 
 The detailed results are also saved in a tab delimited text file.
+
+# Creation of PosEdiOn projects
+
+PosEdiOn projects are folders with the following files:
+
+* The PosEdiOn program (.py and/or .exe versions). Please, keep in mind that if you want to send the projects by emails the inclusion of .exe files may be problematic, as they may be blocked by the email service.
+* The config.yaml file for PosEdiOn
+* The project file (a .sqlite file)
+
+## Editing the config.yaml file
+
+The config.yaml file contais all the configurations. It can be edited with any text editor.
+
+```
+Project:
+    file: project-NMT-eng-spa.sqlite
+    
+Languages:
+    source: eng
+    target: spa
+
+Size:
+    height: 10
+    width: 80
+    
+Behaviour:
+    allowEditSL: True
+
+Font:
+    font: courier 12
+
+Chronometer:
+    status: show
+    #possible values: show / hide
+        
+Definition:
+    symbols: "! @ # $ % ^ & ( ) _ { } [ ] ' ? ¿ ! ¡ < >"
+    punctuation: ", : ; ."
+    nameuserdef1: mathematical
+    userdef1: "+ - * / =" 
+    nameuserdef2: None
+    userdef2: None
+    nameuserdef3: None
+    userdef3: None
+```
+
