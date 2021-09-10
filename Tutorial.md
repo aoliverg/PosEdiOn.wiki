@@ -137,3 +137,5 @@ The program also generates an MS Excel (.xlsx) file with two tabs. In the **All*
 In the **Detailed** tab we can observe the results for each segment:
 
 ![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-excel-2.PNG)
+
+The detailed results are also saved in a tab delimited text file.
