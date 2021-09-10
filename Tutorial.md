@@ -196,3 +196,4 @@ The project files can be created from text files or from XLIFF files. In this tu
 * [rawMT-SMT-spa.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/rawMT-SMT-spa.txt): the Spanish machine translated text using a statistical system.
 * [rawMT-NMT-fra.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/rawMT-NMT-fra.txt): the French machine translated text using a neural system.
 
+To create the projects follow the [instructions of the txt2PosEdiOn program](https://github.com/aoliverg/PosEdiOn/wiki/txt2PosEdion).
