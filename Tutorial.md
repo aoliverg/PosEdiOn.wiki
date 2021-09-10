@@ -189,7 +189,7 @@ The meaning of the parameters are the following:
 
 The project files can be created from text files or from XLIFF files. In this tutorial we will use text files and the following files are provided:
 
-* [source-eng.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/source-eng.txt)
+* [source-eng.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/target-spa.txt)
 * [target-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/target-spa.txt)
 * [target-fra.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/target-fra.txt)
 * [rawMT-NMT-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-NMT-spa.txt)
