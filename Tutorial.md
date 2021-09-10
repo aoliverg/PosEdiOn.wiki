@@ -20,10 +20,12 @@ We provide the following set of files to perform the evaluation:
 * To evaluate a Statistical English-Spanish MT system ([https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-SMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-SMT-eng-spa.zip):
    - Source segments: eval.en
    - Reference translations: eval.es
-   - Machine translated segments: eval.en-Marian.es
+   - Machine translated segments: eval.en-Moses.es
 * To evaluate a Neural English-French MT system ([https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-fra.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-fra.zip):
    - Source segments: eval.en
    - Reference translations: eval.fr
    - Machine translated segments: eval.en-Marian.fr
 
 If you want to evaluate your own system you need a set of segments in the source languages with their corresponding reference translations to the target language. These segments should not be present in the training corpus of the MT system. Then, you need to translate the source segments with the MT system to be evaluated.
+
+Download MTUOC-Eval from [Github](https://github.com/aoliverg/MTUOC-eval) and read the prerequisites and how to run it in the [wiki](https://github.com/aoliverg/MTUOC-eval/wiki/MTUOC-eval) 
