@@ -32,7 +32,7 @@ Download MTUOC-Eval from [Github](https://github.com/aoliverg/MTUOC-eval) and re
 
 # Post-editing a PosEdiOn project
 
-In this part of the tutorial we will learn to use PosEdiOn to post-edit a project. The project are already created and at the end of the tutorial we will learn to create PosEdiOn projects.
+In this part of the tutorial we will learn to use PosEdiOn to post-edit a project. The project are already created and at the end of the tutorial we will learn to create PosEdiOn projects. Download PosEdion from [Github](https://github.com/aoliverg/PosEdiOn).
 
 PosEdiOn projects contain all the required files and also the PosEdiOn program (both as Python file and as Windows executable). You can choose one of the following projects to do the tutorial:
 
@@ -70,3 +70,51 @@ The editor can work in Insert or Overwrite mode. The behaviour can be changed us
 You can use copy (**Ctrl+c**), cut (**Ctrl+x**) and paste (**Ctrl+v**) operations.
 
 The post-edition task can be stoped at any time closing the PosEdiOn program and restarted reopening the program again.
+
+# Analyzing the results with PosEdiOn-analyzer
+
+In this part of the tutorial we will learn to use PosEdiOn-analyzer to analyze a post-edition process performed with PosEdion. You can use the projecte you have post-edited in the previous section of the tutorial. If you don't have any post-edited project you can use this [one](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-spa-postedited.zip). Download PosEdion-analyzer from [Github](https://github.com/aoliverg/PosEdiOn). Double click in the PosEdion-analyzer program and the following interface will appear:
+
+
+
+
+
+```
+TOTAL EVALUATED SEGMENT PAIRS:10
+EQUAL SEGMENTS: 3 OF 10 SEGMENTS - 30.0 %
+EQUAL TOKENS: 42 OF 243 TOKENS - 17.28 %
+TOTAL TIME: 0:04:46 NORM TIME: 1.18 per token
+TOTAL KEYSTROKES: 428 NORM KEYSTROKES: 1.76 per token
+TOTAL MOUSE ACTIONS: 5 NORM MOUSE ACTIONS: 0.02 per token
+INSERTIONS:123
+DELETIONS: 37
+SUBSTITUTIONS: 0
+REORDERING: 0
+KSR:     0.3097
+MAR:     0.0215
+KSRM:    0.3312
+BLEU:    0.8
+NIST:    6.9
+TER:     0.9
+WER:     0.15
+%EdDist: 8.83
+
+PRUNED VALUES: 
+mean time: 1.2 per token
+st. dev. time: 0.57 per token
+KSR:     0.3097
+MAR:     0.0215
+KSRM:    0.3312
+INSERTIONS:123
+DELETIONS: 37
+SUBSTITUTIONS: 0
+REORDERING: 0
+KSR:     0.3097
+MAR:     0.0215
+KSRM:    0.3312
+BLEU:    0.8
+NIST:    6.9
+TER:     0.9
+WER:     0.15
+%EdDist: 8.83
+```
