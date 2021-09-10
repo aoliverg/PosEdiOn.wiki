@@ -189,10 +189,10 @@ The meaning of the parameters are the following:
 
 The project files can be created from text files or from XLIFF files. In this tutorial we will use text files and the following files are provided:
 
-* [source-eng.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/target-spa.txt)
-* [target-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/target-spa.txt)
-* [target-fra.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/target-fra.txt)
-* [rawMT-NMT-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-NMT-spa.txt)
-* [rawMT-SMT-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-SMT-spa.txt)
-* [rawMT-NMT-fra.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-NMT-fra.txt)
+* [source-eng.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/target-spa.txt): the English source file.
+* [target-spa.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/target-spa.txt): the Spanish published translation. You don't need this file for project creation.
+* [target-fra.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/target-fra.txt): the French published translation. You don't need this file for project creation.
+* [rawMT-NMT-spa.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/rawMT-NMT-spa.txt): the Spanish machine translated text using a neural system.
+* [rawMT-SMT-spa.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/rawMT-SMT-spa.txt): the Spanish machine translated text using a statistical system.
+* [rawMT-NMT-fra.txt](https://raw.githubusercontent.com/aoliverg/PosEdiOn/master/tutorial/rawMT-NMT-fra.txt): the French machine translated text using a neural system.
 
