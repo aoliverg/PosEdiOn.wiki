@@ -173,15 +173,26 @@ Font:
 Chronometer:
     status: show
     #possible values: show / hide
-        
-Definition:
-    symbols: "! @ # $ % ^ & ( ) _ { } [ ] ' ? ¿ ! ¡ < >"
-    punctuation: ", : ; ."
-    nameuserdef1: mathematical
-    userdef1: "+ - * / =" 
-    nameuserdef2: None
-    userdef2: None
-    nameuserdef3: None
-    userdef3: None
 ```
+The meaning of the parameters are the following:
+
+* Project - file: the name of the projecte (sqlite file) to work with
+* Languages - source: the source language
+* Languages - target: the target language
+* Size - height: the heigh size of the interface
+* Size - width: the width size of the interface
+* Behaviour - allowEditSL: whether to allow to edit the source segment
+* Font - font: the font and size
+* Chronometer - status: wether to show or hide the chronometer
+
+## Creation of the project file
+
+The project files can be created from text files or from XLIFF files. In this tutorial we will use text files and the following files are provided:
+
+* [source-eng.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/source-eng.txt)
+* [target-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/target-spa.txt)
+* [target-fra.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/target-fra.txt)
+* [rawMT-NMT-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-NMT-spa.txt)
+* [rawMT-SMT-spa.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-SMT-spa.txt)
+* [rawMT-NMT-fra.txt](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/rawMT-NMT-fra.txt)
 
