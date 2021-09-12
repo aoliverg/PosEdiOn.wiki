@@ -32,7 +32,7 @@ Download MTUOC-Eval from [Github](https://github.com/aoliverg/MTUOC-eval) and re
 
 # Post-editing a PosEdiOn project
 
-In this part of the tutorial we will learn to use PosEdiOn to post-edit a project. The project are already created and at the end of the tutorial we will learn to create PosEdiOn projects. Download PosEdion from [Github](https://github.com/aoliverg/PosEdiOn).
+In this part of the tutorial we will learn to use PosEdiOn to post-edit a project. The project are already created and at the end of the tutorial we will learn to create PosEdiOn projects. 
 
 PosEdiOn projects contain all the required files and also the PosEdiOn program (both as Python file and as Windows executable). You can choose one of the following projects to do the tutorial:
 
