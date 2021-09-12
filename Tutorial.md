@@ -28,7 +28,7 @@ We provide the following set of files to perform the evaluation:
 
 If you want to evaluate your own system you need a set of segments in the source languages with their corresponding reference translations to the target language. These segments should not be present in the training corpus of the MT system. Then, you need to translate the source segments with the MT system to be evaluated.
 
-Download MTUOC-Eval from [Github](https://github.com/aoliverg/MTUOC-eval) and read the prerequisites and how to run it in the [wiki](https://github.com/aoliverg/MTUOC-eval/wiki/MTUOC-eval) 
+Download MTUOC-Eval from [Github](https://github.com/aoliverg/MTUOC-eval) and read the prerequisites and how to run it in the [wiki](https://github.com/aoliverg/MTUOC-eval/wiki) 
 
 # Post-editing a PosEdiOn project
 
