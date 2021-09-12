@@ -73,7 +73,7 @@ The post-edition task can be stoped at any time closing the PosEdiOn program and
 
 # Analyzing the results with PosEdiOn-analyzer
 
-In this part of the tutorial we will learn to use PosEdiOn-analyzer to analyze a post-edition process performed with PosEdion. You can use the projecte you have post-edited in the previous section of the tutorial. If you don't have any post-edited project you can use this [one](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-spa-postedited.zip). Download PosEdion-analyzer from [Github](https://github.com/aoliverg/PosEdiOn). Double click in the PosEdion-analyzer program and the following interface will appear:
+In this part of the tutorial we will learn to use PosEdiOn-analyzer to analyze a post-edition process performed with PosEdion. You can use the project you have post-edited in the previous section of the tutorial. If you don't have any post-edited project you can use this [one](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-spa-postedited.zip). Download PosEdion-analyzer from [Github](https://github.com/aoliverg/PosEdiOn). Double click in the PosEdion-analyzer program and the following interface will appear:
 
 ![](https://github.com/aoliverg/imageswiki/blob/main/PosEdion-analizer-1.PNG)
 
@@ -176,7 +176,7 @@ Chronometer:
 ```
 The meaning of the parameters are the following:
 
-* Project - file: the name of the projecte (sqlite file) to work with
+* Project - file: the name of the project (sqlite file) to work with
 * Languages - source: the source language
 * Languages - target: the target language
 * Size - height: the heigh size of the interface
