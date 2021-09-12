@@ -13,15 +13,15 @@ There are several programs available to get different automatic evaluation metri
 
 We provide the following set of files to perform the evaluation:
 
-* To evaluate a Neural English-Spanish MT system ([https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-spa.zip):
+* To evaluate a Neural English-Spanish MT system ([evaluation-NMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-spa.zip)):
    - Source segments: eval.en
    - Reference translations: eval.es
    - Machine translated segments: eval.en-Marian.es
-* To evaluate a Statistical English-Spanish MT system ([https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-SMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-SMT-eng-spa.zip):
+* To evaluate a Statistical English-Spanish MT system ([evaluation-SMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-SMT-eng-spa.zip)):
    - Source segments: eval.en
    - Reference translations: eval.es
    - Machine translated segments: eval.en-Moses.es
-* To evaluate a Neural English-French MT system ([https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-fra.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-fra.zip):
+* To evaluate a Neural English-French MT system ([evaluation-NMT-eng-fra.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/evaluation-NMT-eng-fra.zip)):
    - Source segments: eval.en
    - Reference translations: eval.fr
    - Machine translated segments: eval.en-Marian.fr
