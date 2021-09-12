@@ -37,7 +37,7 @@ In this part of the tutorial we will learn to use PosEdiOn to post-edit a projec
 PosEdiOn projects contain all the required files and also the PosEdiOn program (both as Python file and as Windows executable). You can choose one of the following projects to do the tutorial:
 
 * English-Spanish Neural MT: [project-NMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-spa.zip)
-* English-Spanish Statistical MT: [project-SMT-eng-spa.zip] (https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-SMT-eng-spa.zip)
+* English-Spanish Statistical MT: [project-SMT-eng-spa.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-SMT-eng-spa.zip)
 * English-French Neural MT: [project-NMT-eng-fra.zip](https://github.com/aoliverg/PosEdiOn/blob/master/tutorial/project-NMT-eng-fra.zip)
 
 You can choose one of these projects, download and uncompress it. A folder with the required files will be created. Then, access the folder and run PosEdiOn by double-clicking it (to the .py or .exe file). The following inferface will appear:
