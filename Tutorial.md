@@ -1,8 +1,12 @@
 # Introduction
 
-In this tutoria we'll learn:
+In this tutorial we'll learn:
 
 * How to get post-editing effort indicators using PosEdiOn (to perform the post-editing task) and PosEdiOn-analyzer (to evaluate the results and get the indicators)
+
+If you want to know more about PosEdiOn, read the following publication:
+
+Antoni Oliver, Sergi Alvarez, and Toni Badia. 2020. [PosEdiOn: Post-Editing Assessment in PythOn](https://aclanthology.org/2020.eamt-1.43/). In Proceedings of the 22nd Annual Conference of the European Association for Machine Translation, pages 403–410, Lisboa, Portugal. European Association for Machine Translation.
 
 # Post-editing a PosEdiOn project
 
